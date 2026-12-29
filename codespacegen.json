@@ -29,7 +29,7 @@
     },
     {
       "profileName": "rust",
-      "image": "rust:1.100-slim",
+      "image": "rust:1.101-slim",
       "vscodeExtensions": [
         "Zerotaskx.rust-extension-pack"
       ]
